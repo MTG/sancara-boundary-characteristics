@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ANNOTATION_DOCUMENT AUTHOR="" DATE="2024-08-30T12:31:47+01:00"
+    FORMAT="3.0" VERSION="3.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+    <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
+        <MEDIA_DESCRIPTOR
+            MEDIA_URL="file:///Users/lara.pearson/Documents/Gesture network collab/audio new filenames 25 February 2023/Performer1_Sess1_Atana.wav"
+            MIME_TYPE="audio/x-wav" RELATIVE_MEDIA_URL="../audio new filenames 25 February 2023/Performer1_Sess1_Atana.wav"/>
+        <PROPERTY NAME="URN">urn:nl-mpi-tools-elan-eaf:7e57fd79-7fe4-43a9-8b61-a5206103decf</PROPERTY>
+        <PROPERTY NAME="lastUsedAnnotationId">124</PROPERTY>
+    </HEADER>
+    <TIME_ORDER>
+        <TIME_SLOT TIME_SLOT_ID="ts1" TIME_VALUE="19520"/>
+        <TIME_SLOT TIME_SLOT_ID="ts2" TIME_VALUE="19520"/>
+        <TIME_SLOT TIME_SLOT_ID="ts3" TIME_VALUE="19520"/>
+        <TIME_SLOT TIME_SLOT_ID="ts4" TIME_VALUE="22432"/>
+        <TIME_SLOT TIME_SLOT_ID="ts5" TIME_VALUE="22432"/>
+        <TIME_SLOT TIME_SLOT_ID="ts6" TIME_VALUE="26750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts7" TIME_VALUE="26750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts8" TIME_VALUE="26750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts9" TIME_VALUE="26750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts10" TIME_VALUE="26770"/>
+        <TIME_SLOT TIME_SLOT_ID="ts11" TIME_VALUE="26770"/>
+        <TIME_SLOT TIME_SLOT_ID="ts12" TIME_VALUE="28216"/>
+        <TIME_SLOT TIME_SLOT_ID="ts13" TIME_VALUE="28216"/>
+        <TIME_SLOT TIME_SLOT_ID="ts14" TIME_VALUE="30060"/>
+        <TIME_SLOT TIME_SLOT_ID="ts15" TIME_VALUE="30060"/>
+        <TIME_SLOT TIME_SLOT_ID="ts16" TIME_VALUE="30060"/>
+        <TIME_SLOT TIME_SLOT_ID="ts17" TIME_VALUE="32090"/>
+        <TIME_SLOT TIME_SLOT_ID="ts18" TIME_VALUE="33880"/>
+        <TIME_SLOT TIME_SLOT_ID="ts19" TIME_VALUE="33880"/>
+        <TIME_SLOT TIME_SLOT_ID="ts20" TIME_VALUE="37013"/>
+        <TIME_SLOT TIME_SLOT_ID="ts21" TIME_VALUE="37013"/>
+        <TIME_SLOT TIME_SLOT_ID="ts22" TIME_VALUE="40280"/>
+        <TIME_SLOT TIME_SLOT_ID="ts23" TIME_VALUE="40280"/>
+        <TIME_SLOT TIME_SLOT_ID="ts24" TIME_VALUE="40280"/>
+        <TIME_SLOT TIME_SLOT_ID="ts25" TIME_VALUE="40600"/>
+        <TIME_SLOT TIME_SLOT_ID="ts26" TIME_VALUE="40600"/>
+        <TIME_SLOT TIME_SLOT_ID="ts27" TIME_VALUE="40621"/>
+        <TIME_SLOT TIME_SLOT_ID="ts28" TIME_VALUE="41796"/>
+        <TIME_SLOT TIME_SLOT_ID="ts29" TIME_VALUE="41796"/>
+        <TIME_SLOT TIME_SLOT_ID="ts30" TIME_VALUE="43270"/>
+        <TIME_SLOT TIME_SLOT_ID="ts31" TIME_VALUE="43270"/>
+        <TIME_SLOT TIME_SLOT_ID="ts32" TIME_VALUE="43270"/>
+        <TIME_SLOT TIME_SLOT_ID="ts33" TIME_VALUE="43780"/>
+        <TIME_SLOT TIME_SLOT_ID="ts34" TIME_VALUE="43780"/>
+        <TIME_SLOT TIME_SLOT_ID="ts35" TIME_VALUE="43780"/>
+        <TIME_SLOT TIME_SLOT_ID="ts36" TIME_VALUE="45490"/>
+        <TIME_SLOT TIME_SLOT_ID="ts37" TIME_VALUE="45500"/>
+        <TIME_SLOT TIME_SLOT_ID="ts38" TIME_VALUE="47110"/>
+        <TIME_SLOT TIME_SLOT_ID="ts39" TIME_VALUE="47110"/>
+        <TIME_SLOT TIME_SLOT_ID="ts40" TIME_VALUE="48351"/>
+        <TIME_SLOT TIME_SLOT_ID="ts41" TIME_VALUE="50130"/>
+        <TIME_SLOT TIME_SLOT_ID="ts42" TIME_VALUE="50130"/>
+        <TIME_SLOT TIME_SLOT_ID="ts43" TIME_VALUE="50130"/>
+        <TIME_SLOT TIME_SLOT_ID="ts44" TIME_VALUE="50130"/>
+        <TIME_SLOT TIME_SLOT_ID="ts45" TIME_VALUE="51297"/>
+        <TIME_SLOT TIME_SLOT_ID="ts46" TIME_VALUE="51310"/>
+        <TIME_SLOT TIME_SLOT_ID="ts47" TIME_VALUE="51310"/>
+        <TIME_SLOT TIME_SLOT_ID="ts48" TIME_VALUE="51310"/>
+        <TIME_SLOT TIME_SLOT_ID="ts49" TIME_VALUE="51310"/>
+        <TIME_SLOT TIME_SLOT_ID="ts50" TIME_VALUE="51640"/>
+        <TIME_SLOT TIME_SLOT_ID="ts51" TIME_VALUE="53940"/>
+        <TIME_SLOT TIME_SLOT_ID="ts52" TIME_VALUE="53940"/>
+        <TIME_SLOT TIME_SLOT_ID="ts53" TIME_VALUE="54590"/>
+        <TIME_SLOT TIME_SLOT_ID="ts54" TIME_VALUE="54590"/>
+        <TIME_SLOT TIME_SLOT_ID="ts55" TIME_VALUE="54590"/>
+        <TIME_SLOT TIME_SLOT_ID="ts56" TIME_VALUE="60810"/>
+        <TIME_SLOT TIME_SLOT_ID="ts57" TIME_VALUE="60810"/>
+        <TIME_SLOT TIME_SLOT_ID="ts58" TIME_VALUE="61864"/>
+        <TIME_SLOT TIME_SLOT_ID="ts59" TIME_VALUE="61864"/>
+        <TIME_SLOT TIME_SLOT_ID="ts60" TIME_VALUE="64120"/>
+        <TIME_SLOT TIME_SLOT_ID="ts61" TIME_VALUE="64120"/>
+        <TIME_SLOT TIME_SLOT_ID="ts62" TIME_VALUE="64120"/>
+        <TIME_SLOT TIME_SLOT_ID="ts63" TIME_VALUE="64120"/>
+        <TIME_SLOT TIME_SLOT_ID="ts64" TIME_VALUE="64120"/>
+        <TIME_SLOT TIME_SLOT_ID="ts65" TIME_VALUE="64480"/>
+        <TIME_SLOT TIME_SLOT_ID="ts66" TIME_VALUE="68280"/>
+        <TIME_SLOT TIME_SLOT_ID="ts67" TIME_VALUE="68375"/>
+        <TIME_SLOT TIME_SLOT_ID="ts68" TIME_VALUE="70783"/>
+        <TIME_SLOT TIME_SLOT_ID="ts69" TIME_VALUE="70783"/>
+        <TIME_SLOT TIME_SLOT_ID="ts70" TIME_VALUE="70850"/>
+        <TIME_SLOT TIME_SLOT_ID="ts71" TIME_VALUE="71581"/>
+        <TIME_SLOT TIME_SLOT_ID="ts72" TIME_VALUE="73283"/>
+        <TIME_SLOT TIME_SLOT_ID="ts73" TIME_VALUE="73283"/>
+        <TIME_SLOT TIME_SLOT_ID="ts74" TIME_VALUE="73283"/>
+        <TIME_SLOT TIME_SLOT_ID="ts75" TIME_VALUE="73290"/>
+        <TIME_SLOT TIME_SLOT_ID="ts76" TIME_VALUE="73550"/>
+        <TIME_SLOT TIME_SLOT_ID="ts77" TIME_VALUE="73550"/>
+        <TIME_SLOT TIME_SLOT_ID="ts78" TIME_VALUE="73554"/>
+        <TIME_SLOT TIME_SLOT_ID="ts79" TIME_VALUE="76608"/>
+        <TIME_SLOT TIME_SLOT_ID="ts80" TIME_VALUE="76608"/>
+        <TIME_SLOT TIME_SLOT_ID="ts81" TIME_VALUE="76608"/>
+        <TIME_SLOT TIME_SLOT_ID="ts82" TIME_VALUE="77621"/>
+        <TIME_SLOT TIME_SLOT_ID="ts83" TIME_VALUE="79530"/>
+        <TIME_SLOT TIME_SLOT_ID="ts84" TIME_VALUE="79530"/>
+        <TIME_SLOT TIME_SLOT_ID="ts85" TIME_VALUE="79530"/>
+        <TIME_SLOT TIME_SLOT_ID="ts86" TIME_VALUE="79530"/>
+        <TIME_SLOT TIME_SLOT_ID="ts87" TIME_VALUE="80170"/>
+        <TIME_SLOT TIME_SLOT_ID="ts88" TIME_VALUE="80170"/>
+        <TIME_SLOT TIME_SLOT_ID="ts89" TIME_VALUE="83050"/>
+        <TIME_SLOT TIME_SLOT_ID="ts90" TIME_VALUE="83050"/>
+        <TIME_SLOT TIME_SLOT_ID="ts91" TIME_VALUE="83362"/>
+        <TIME_SLOT TIME_SLOT_ID="ts92" TIME_VALUE="87351"/>
+        <TIME_SLOT TIME_SLOT_ID="ts93" TIME_VALUE="87351"/>
+        <TIME_SLOT TIME_SLOT_ID="ts94" TIME_VALUE="88364"/>
+        <TIME_SLOT TIME_SLOT_ID="ts95" TIME_VALUE="88364"/>
+        <TIME_SLOT TIME_SLOT_ID="ts96" TIME_VALUE="90190"/>
+        <TIME_SLOT TIME_SLOT_ID="ts97" TIME_VALUE="90190"/>
+        <TIME_SLOT TIME_SLOT_ID="ts98" TIME_VALUE="90190"/>
+        <TIME_SLOT TIME_SLOT_ID="ts99" TIME_VALUE="90680"/>
+        <TIME_SLOT TIME_SLOT_ID="ts100" TIME_VALUE="90680"/>
+        <TIME_SLOT TIME_SLOT_ID="ts101" TIME_VALUE="92229"/>
+        <TIME_SLOT TIME_SLOT_ID="ts102" TIME_VALUE="92378"/>
+        <TIME_SLOT TIME_SLOT_ID="ts103" TIME_VALUE="94170"/>
+        <TIME_SLOT TIME_SLOT_ID="ts104" TIME_VALUE="94188"/>
+        <TIME_SLOT TIME_SLOT_ID="ts105" TIME_VALUE="94229"/>
+        <TIME_SLOT TIME_SLOT_ID="ts106" TIME_VALUE="95648"/>
+        <TIME_SLOT TIME_SLOT_ID="ts107" TIME_VALUE="95650"/>
+        <TIME_SLOT TIME_SLOT_ID="ts108" TIME_VALUE="97335"/>
+        <TIME_SLOT TIME_SLOT_ID="ts109" TIME_VALUE="97335"/>
+        <TIME_SLOT TIME_SLOT_ID="ts110" TIME_VALUE="97335"/>
+        <TIME_SLOT TIME_SLOT_ID="ts111" TIME_VALUE="98010"/>
+        <TIME_SLOT TIME_SLOT_ID="ts112" TIME_VALUE="98010"/>
+        <TIME_SLOT TIME_SLOT_ID="ts113" TIME_VALUE="98010"/>
+        <TIME_SLOT TIME_SLOT_ID="ts114" TIME_VALUE="100740"/>
+        <TIME_SLOT TIME_SLOT_ID="ts115" TIME_VALUE="100756"/>
+        <TIME_SLOT TIME_SLOT_ID="ts116" TIME_VALUE="101540"/>
+        <TIME_SLOT TIME_SLOT_ID="ts117" TIME_VALUE="101540"/>
+        <TIME_SLOT TIME_SLOT_ID="ts118" TIME_VALUE="102716"/>
+        <TIME_SLOT TIME_SLOT_ID="ts119" TIME_VALUE="105920"/>
+        <TIME_SLOT TIME_SLOT_ID="ts120" TIME_VALUE="105920"/>
+        <TIME_SLOT TIME_SLOT_ID="ts121" TIME_VALUE="105920"/>
+        <TIME_SLOT TIME_SLOT_ID="ts122" TIME_VALUE="105920"/>
+        <TIME_SLOT TIME_SLOT_ID="ts123" TIME_VALUE="106140"/>
+        <TIME_SLOT TIME_SLOT_ID="ts124" TIME_VALUE="106148"/>
+        <TIME_SLOT TIME_SLOT_ID="ts125" TIME_VALUE="107440"/>
+        <TIME_SLOT TIME_SLOT_ID="ts126" TIME_VALUE="107440"/>
+        <TIME_SLOT TIME_SLOT_ID="ts127" TIME_VALUE="107440"/>
+        <TIME_SLOT TIME_SLOT_ID="ts128" TIME_VALUE="108716"/>
+        <TIME_SLOT TIME_SLOT_ID="ts129" TIME_VALUE="108716"/>
+        <TIME_SLOT TIME_SLOT_ID="ts130" TIME_VALUE="111170"/>
+        <TIME_SLOT TIME_SLOT_ID="ts131" TIME_VALUE="111170"/>
+        <TIME_SLOT TIME_SLOT_ID="ts132" TIME_VALUE="111170"/>
+        <TIME_SLOT TIME_SLOT_ID="ts133" TIME_VALUE="111170"/>
+        <TIME_SLOT TIME_SLOT_ID="ts134" TIME_VALUE="111170"/>
+        <TIME_SLOT TIME_SLOT_ID="ts135" TIME_VALUE="111490"/>
+        <TIME_SLOT TIME_SLOT_ID="ts136" TIME_VALUE="111490"/>
+        <TIME_SLOT TIME_SLOT_ID="ts137" TIME_VALUE="113189"/>
+        <TIME_SLOT TIME_SLOT_ID="ts138" TIME_VALUE="113189"/>
+        <TIME_SLOT TIME_SLOT_ID="ts139" TIME_VALUE="113527"/>
+        <TIME_SLOT TIME_SLOT_ID="ts140" TIME_VALUE="115216"/>
+        <TIME_SLOT TIME_SLOT_ID="ts141" TIME_VALUE="115216"/>
+        <TIME_SLOT TIME_SLOT_ID="ts142" TIME_VALUE="115280"/>
+        <TIME_SLOT TIME_SLOT_ID="ts143" TIME_VALUE="122830"/>
+        <TIME_SLOT TIME_SLOT_ID="ts144" TIME_VALUE="122837"/>
+    </TIME_ORDER>
+    <TIER LINGUISTIC_TYPE_REF="default-lt" TIER_ID="Piḍis">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a1"
+                TIME_SLOT_REF1="ts1" TIME_SLOT_REF2="ts6">
+                <ANNOTATION_VALUE>mprsnsrsnssndd</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a2"
+                TIME_SLOT_REF1="ts10" TIME_SLOT_REF2="ts14">
+                <ANNOTATION_VALUE>pdnsrsnpddnp</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a3"
+                TIME_SLOT_REF1="ts18" TIME_SLOT_REF2="ts22">
+                <ANNOTATION_VALUE>mpnsrsnsrsnrsndd</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a4"
+                TIME_SLOT_REF1="ts25" TIME_SLOT_REF2="ts30">
+                <ANNOTATION_VALUE>nsrsnpddnp</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a5"
+                TIME_SLOT_REF1="ts33" TIME_SLOT_REF2="ts36">
+                <ANNOTATION_VALUE>psdnp</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a6"
+                TIME_SLOT_REF1="ts38" TIME_SLOT_REF2="ts41">
+                <ANNOTATION_VALUE> mpnpnpmrmrmpmnp</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a7"
+                TIME_SLOT_REF1="ts42" TIME_SLOT_REF2="ts47">
+                <ANNOTATION_VALUE>pdnp</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a8"
+                TIME_SLOT_REF1="ts50" TIME_SLOT_REF2="ts51">
+                <ANNOTATION_VALUE>mpssndd</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a17"
+                TIME_SLOT_REF1="ts53" TIME_SLOT_REF2="ts60">
+                <ANNOTATION_VALUE>mpnsrsnsrmrsnssnd</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a9"
+                TIME_SLOT_REF1="ts70" TIME_SLOT_REF2="ts75">
+                <ANNOTATION_VALUE>rsnrsnpdnp</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a18"
+                TIME_SLOT_REF1="ts76" TIME_SLOT_REF2="ts83">
+                <ANNOTATION_VALUE>mpnsrmrmrssnsrmrsnssnd</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a10"
+                TIME_SLOT_REF1="ts87" TIME_SLOT_REF2="ts89">
+                <ANNOTATION_VALUE>nsgmrs</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a11"
+                TIME_SLOT_REF1="ts99" TIME_SLOT_REF2="ts103">
+                <ANNOTATION_VALUE>pdnddnsn</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a12"
+                TIME_SLOT_REF1="ts107" TIME_SLOT_REF2="ts108">
+                <ANNOTATION_VALUE>snpdnp</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a13"
+                TIME_SLOT_REF1="ts111" TIME_SLOT_REF2="ts114">
+                <ANNOTATION_VALUE>psdnpm</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a14"
+                TIME_SLOT_REF1="ts116" TIME_SLOT_REF2="ts120">
+                <ANNOTATION_VALUE>mpnpnpmrmrmpmnpdnp</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a15"
+                TIME_SLOT_REF1="ts125" TIME_SLOT_REF2="ts130">
+                <ANNOTATION_VALUE>prssnsrsnssnd</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a16"
+                TIME_SLOT_REF1="ts135" TIME_SLOT_REF2="ts142">
+                <ANNOTATION_VALUE>pdnddnsn</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER LINGUISTIC_TYPE_REF="default-lt" TIER_ID="Core piḍi">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a19"
+                TIME_SLOT_REF1="ts2" TIME_SLOT_REF2="ts7">
+                <ANNOTATION_VALUE>mprsnrsnssndd</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a20"
+                TIME_SLOT_REF1="ts19" TIME_SLOT_REF2="ts23">
+                <ANNOTATION_VALUE>mpnsrsnrsnssndd</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a21"
+                TIME_SLOT_REF1="ts54" TIME_SLOT_REF2="ts61">
+                <ANNOTATION_VALUE>mpnsrsnrsnssndd</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a22"
+                TIME_SLOT_REF1="ts77" TIME_SLOT_REF2="ts84">
+                <ANNOTATION_VALUE>mpnsrsnrsnssndd</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a23"
+                TIME_SLOT_REF1="ts126" TIME_SLOT_REF2="ts131">
+                <ANNOTATION_VALUE>mprsnrsnssndd</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER LINGUISTIC_TYPE_REF="default-lt" TIER_ID="Sanchara-s">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a46"
+                TIME_SLOT_REF1="ts3" TIME_SLOT_REF2="ts4">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a47"
+                TIME_SLOT_REF1="ts5" TIME_SLOT_REF2="ts8">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a48"
+                TIME_SLOT_REF1="ts11" TIME_SLOT_REF2="ts15">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a49"
+                TIME_SLOT_REF1="ts17" TIME_SLOT_REF2="ts20">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a50"
+                TIME_SLOT_REF1="ts21" TIME_SLOT_REF2="ts24">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a73"
+                TIME_SLOT_REF1="ts26" TIME_SLOT_REF2="ts31">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a51"
+                TIME_SLOT_REF1="ts34" TIME_SLOT_REF2="ts45">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a55"
+                TIME_SLOT_REF1="ts46" TIME_SLOT_REF2="ts52">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a56"
+                TIME_SLOT_REF1="ts55" TIME_SLOT_REF2="ts56">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a57"
+                TIME_SLOT_REF1="ts57" TIME_SLOT_REF2="ts62">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a75"
+                TIME_SLOT_REF1="ts65" TIME_SLOT_REF2="ts66">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a58"
+                TIME_SLOT_REF1="ts67" TIME_SLOT_REF2="ts68">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a59"
+                TIME_SLOT_REF1="ts69" TIME_SLOT_REF2="ts72">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a60"
+                TIME_SLOT_REF1="ts73" TIME_SLOT_REF2="ts79">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a61"
+                TIME_SLOT_REF1="ts80" TIME_SLOT_REF2="ts85">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a76"
+                TIME_SLOT_REF1="ts88" TIME_SLOT_REF2="ts90">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a62"
+                TIME_SLOT_REF1="ts91" TIME_SLOT_REF2="ts92">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a63"
+                TIME_SLOT_REF1="ts93" TIME_SLOT_REF2="ts96">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a64"
+                TIME_SLOT_REF1="ts100" TIME_SLOT_REF2="ts101">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a77"
+                TIME_SLOT_REF1="ts102" TIME_SLOT_REF2="ts104">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a66"
+                TIME_SLOT_REF1="ts105" TIME_SLOT_REF2="ts109">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a67"
+                TIME_SLOT_REF1="ts112" TIME_SLOT_REF2="ts119">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a69"
+                TIME_SLOT_REF1="ts123" TIME_SLOT_REF2="ts133">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a71"
+                TIME_SLOT_REF1="ts136" TIME_SLOT_REF2="ts137">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a72"
+                TIME_SLOT_REF1="ts138" TIME_SLOT_REF2="ts143">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER LINGUISTIC_TYPE_REF="default-lt" TIER_ID="Shorter sanchara-s">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a81"
+                TIME_SLOT_REF1="ts9" TIME_SLOT_REF2="ts12">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a82"
+                TIME_SLOT_REF1="ts13" TIME_SLOT_REF2="ts16">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a85"
+                TIME_SLOT_REF1="ts27" TIME_SLOT_REF2="ts28">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a86"
+                TIME_SLOT_REF1="ts29" TIME_SLOT_REF2="ts32">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a87"
+                TIME_SLOT_REF1="ts35" TIME_SLOT_REF2="ts37">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a89"
+                TIME_SLOT_REF1="ts40" TIME_SLOT_REF2="ts48">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a94"
+                TIME_SLOT_REF1="ts58" TIME_SLOT_REF2="ts63">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a97"
+                TIME_SLOT_REF1="ts71" TIME_SLOT_REF2="ts74">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a99"
+                TIME_SLOT_REF1="ts78" TIME_SLOT_REF2="ts81">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a101"
+                TIME_SLOT_REF1="ts82" TIME_SLOT_REF2="ts86">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a105"
+                TIME_SLOT_REF1="ts94" TIME_SLOT_REF2="ts97">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a109"
+                TIME_SLOT_REF1="ts106" TIME_SLOT_REF2="ts110">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a110"
+                TIME_SLOT_REF1="ts113" TIME_SLOT_REF2="ts115">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a112"
+                TIME_SLOT_REF1="ts118" TIME_SLOT_REF2="ts121">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a114"
+                TIME_SLOT_REF1="ts124" TIME_SLOT_REF2="ts129">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a115"
+                TIME_SLOT_REF1="ts128" TIME_SLOT_REF2="ts132">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a117"
+                TIME_SLOT_REF1="ts139" TIME_SLOT_REF2="ts141">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a118"
+                TIME_SLOT_REF1="ts140" TIME_SLOT_REF2="ts144">
+                <ANNOTATION_VALUE/>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER LINGUISTIC_TYPE_REF="default-lt" TIER_ID="queries">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a119"
+                TIME_SLOT_REF1="ts39" TIME_SLOT_REF2="ts43">
+                <ANNOTATION_VALUE>add this pidi?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a120"
+                TIME_SLOT_REF1="ts44" TIME_SLOT_REF2="ts49">
+                <ANNOTATION_VALUE>add this pidi?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a121"
+                TIME_SLOT_REF1="ts59" TIME_SLOT_REF2="ts64">
+                <ANNOTATION_VALUE>choice is different here to other atana, which starts earlier - see 1.25 - also differs to one later in this recording at - 1.28 </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a122"
+                TIME_SLOT_REF1="ts95" TIME_SLOT_REF2="ts98">
+                <ANNOTATION_VALUE>choice is different here to earlier in this performance at 1.08</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a123"
+                TIME_SLOT_REF1="ts117" TIME_SLOT_REF2="ts122">
+                <ANNOTATION_VALUE>add pidi?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a124"
+                TIME_SLOT_REF1="ts127" TIME_SLOT_REF2="ts134">
+                <ANNOTATION_VALUE>add pidi?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="default-lt" TIME_ALIGNABLE="true"/>
+    <CONSTRAINT
+        DESCRIPTION="Time subdivision of parent annotation's time interval, no time gaps allowed within this interval" STEREOTYPE="Time_Subdivision"/>
+    <CONSTRAINT
+        DESCRIPTION="Symbolic subdivision of a parent annotation. Annotations refering to the same parent are ordered" STEREOTYPE="Symbolic_Subdivision"/>
+    <CONSTRAINT DESCRIPTION="1-1 association with a parent annotation" STEREOTYPE="Symbolic_Association"/>
+    <CONSTRAINT
+        DESCRIPTION="Time alignable annotations within the parent annotation's time interval, gaps are allowed" STEREOTYPE="Included_In"/>
+</ANNOTATION_DOCUMENT>
